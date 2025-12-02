@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "lastUpdate": "2025-12-02",
+  "questions": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "topicId": "00000000-0000-0000-0000-000000000001",
+      "questionText": "Bir araç 20 m/s hızla hareket ederken 5 saniyede kaç metre yol alır?",
+      "options": ["100 m", "25 m", "4 m", "15 m"],
+      "correctAnswer": 0,
+      "explanation": "Yol = Hız × Zaman = 20 m/s × 5 s = 100 m",
+      "year": 2023,
+      "examType": "TYT"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "topicId": "00000000-0000-0000-0000-000000000001",
+      "questionText": "2 kg kütleli bir cisme 10 N kuvvet uygulanırsa cismin ivmesi kaç m/s² olur?",
+      "options": ["5 m/s²", "20 m/s²", "12 m/s²", "8 m/s²"],
+      "correctAnswer": 0,
+      "explanation": "F = m·a formülünden: 10 = 2·a, buradan a = 5 m/s²",
+      "year": 2022,
+      "examType": "TYT"
+    }
+  ]
+}
